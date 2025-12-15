@@ -1,0 +1,37 @@
+# Dependencies
+vendor/
+composer.phar
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+storage/logs/*.log
+*.log
+
+# Runtime data
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+storage/bootsnap/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+
+# Docker
+.docker/
+
+# Composer cache
+.cache/
