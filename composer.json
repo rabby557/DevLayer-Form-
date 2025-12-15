@@ -1,0 +1,41 @@
+{
+    "name": "platform/core",
+    "description": "Bootstrap platform core with plugin system and HookBus",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "symfony/console": "^7.0",
+        "symfony/dependency-injection": "^7.0",
+        "symfony/config": "^7.0",
+        "symfony/yaml": "^7.0",
+        "symfony/dotenv": "^7.0",
+        "symfony/filesystem": "^7.0",
+        "monolog/monolog": "^3.0",
+        "doctrine/dbal": "^3.0",
+        "doctrine/migrations": "^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "symfony/var-dumper": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Platform\\Core\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Platform\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "preferred-install": "dist"
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test-coverage": "phpunit --coverage-html coverage",
+        "cs-check": "php-cs-fixer check --dry-run",
+        "cs-fix": "php-cs-fixer fix"
+    }
+}

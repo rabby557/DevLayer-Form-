@@ -1,0 +1,13 @@
+{
+    "name": "sample-plugin",
+    "version": "1.0.0",
+    "description": "A sample plugin demonstrating the plugin system functionality",
+    "author": "Platform Core Team",
+    "class": "SamplePlugin",
+    "main": "SamplePlugin.php",
+    "autoload": {
+        "psr-4": {
+            "SamplePlugin\\": "src/"
+        }
+    }
+}
